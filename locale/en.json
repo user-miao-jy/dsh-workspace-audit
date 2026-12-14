@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace file audit",
+    "description": "Report files and folders in this workspace that no stored conversation has ever used. Use the workspace_unused_files / workspace_file_usage tools, or type /unused in chat."
+  }
+}

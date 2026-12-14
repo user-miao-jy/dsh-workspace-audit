@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "工作区文件审计",
+    "description": "扫描本工作区的会话日志，找出没有任何对话引用过的文件和文件夹；可用 workspace_unused_files / workspace_file_usage 工具，或在对话里输入 /unused。"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "dsh-workspace-audit",
+  "version": "0.2.0",
+  "description": "Audit a workspace against its own session logs: report files no conversation has ever used, via two tools and the /unused command.",
+  "type": "module",
+  "license": "MIT",
+  "icon": "./icon.svg",
+  "meta": {
+    "title": "Workspace file audit",
+    "description": "Scan this workspace's session logs and report files no conversation has ever referenced, plus directories nothing has touched."
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "workspace",
+    "audit",
+    "unused-files",
+    "cleanup"
+  ],
+  "files": [
+    "index.js",
+    "lib/",
+    "locale/",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "AI-GENERATED.md",
+    "LICENSE",
+    "PUBLISHING.md",
+    "README.en.md"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.0-rc.0 <0.3.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/user-miao-jy/dsh-workspace-audit.git"
+  },
+  "homepage": "https://github.com/user-miao-jy/dsh-workspace-audit#readme",
+  "bugs": {
+    "url": "https://github.com/user-miao-jy/dsh-workspace-audit/issues"
+  }
+}
