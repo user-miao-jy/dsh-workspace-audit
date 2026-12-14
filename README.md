@@ -56,7 +56,7 @@ plugin_manager install_bundle → target: <本目录>
 ### 从 GitHub Release
 
 ```bash
-dsh plugin add https://github.com/user-miao-jy/dsh-workspace-audit/releases/latest/download/dsh-workspace-audit.tgz
+dsh plugin add https://github.com/user-miao-jy/dsh-workspace-audit/releases/latest/download/dsh-workspace-audit-0.2.0.tgz
 ```
 
 ### 从 npm（发布后）
