@@ -15,7 +15,7 @@ It reads the workspace's own DSH session logs, extracts every user message and t
 
 ### `/unused` command
 
-Type `/unused` in any chat of this workspace to print the report without a model turn:
+类型`/unused` in any chat of this workspace to print the report without a model turn:
 
 | input | result |
 |---|---|
@@ -72,7 +72,7 @@ Then start a new session in the workspace (or reload the plugin) and use
 ### From a GitHub release tarball
 
 ```bash
-dsh plugin add https://github.com/user-miao-jy/dsh-workspace-audit/releases/latest/download/dsh-workspace-audit.tgz
+dsh plugin add https://github.com/user-miao-jy/dsh-workspace-audit/releases/latest/download/dsh-workspace-audit-0.2.0.tgz
 ```
 
 ### From npm (after publishing)
